@@ -12,6 +12,8 @@
 
 A small, dependency-light building block for **offline, peer-to-peer apps** (BLE mesh, LAN, sim). It carries opaque frames between nodes and lets any consumer run an authenticated, encrypted, in-order byte channel over them — without the transport knowing anything about the application.
 
+**Needs:** Node.js 18+ or a browser. No network of its own: the app supplies the transport (BLE, LAN or simulator). No account, no Nostr, no money.
+
 ESM-only, target ES2022, `Node16` module resolution. British English throughout.
 
 Extracted from a production Nostr application for reuse across ForgeSworn projects.
